@@ -1,0 +1,13 @@
+name: zAhMigrator
+version: '0.0.1'
+main: fun.milkyway.zAhMigrator.ZAhMigrator
+api-version: '1.21'
+commands:
+  zahm:
+    description: zAuctionHouseV3 items migration helper
+    usage: /zahm <prepare|load>
+    permission: zahm.admin
+permissions:
+  zahm.admin:
+    description: Allows running migration commands
+    default: op
